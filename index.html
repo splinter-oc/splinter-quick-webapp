@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Splinter Quick Webapp</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body { margin:0; font-family: Inter, system-ui, -apple-system, sans-serif; display:grid; place-items:center; min-height:100vh; background:linear-gradient(135deg,#111827,#1f2937); color:#f9fafb; }
+    .card { text-align:center; padding:2rem; border:1px solid #374151; border-radius:16px; background:#111827cc; backdrop-filter: blur(6px); max-width:560px; }
+    h1 { margin:.25rem 0 .75rem; font-size:clamp(1.8rem,4vw,2.4rem); }
+    p { margin:.5rem 0 1rem; color:#d1d5db; }
+    button { border:0; border-radius:999px; padding:.7rem 1.2rem; font-weight:600; cursor:pointer; background:#22c55e; color:#052e16; }
+    #count { font-weight:700; color:#86efac; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>🚀 Splinter Quick Webapp</h1>
+    <p>Published from OpenClaw in a few minutes.</p>
+    <p>Clicks: <span id="count">0</span></p>
+    <button id="btn">Click me</button>
+  </main>
+  <script>
+    let count = 0;
+    const out = document.getElementById('count');
+    document.getElementById('btn').addEventListener('click', () => {
+      count += 1;
+      out.textContent = String(count);
+    });
+  </script>
+</body>
+</html>
